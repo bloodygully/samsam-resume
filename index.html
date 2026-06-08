@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>صمصام سمویی | گرافیک دیزاینر و مدرس</title>
+  <meta name="description" content="پورتفولیو و رزومه اسکرولی صمصام سمویی، گرافیک دیزاینر و مدرس نرم‌افزارهای طراحی؛ طراحی لوگو، هویت بصری، برندینگ و آموزش فتوشاپ و ایلاستریتور." />
+  <meta property="og:title" content="صمصام سمویی | پورتفولیو و رزومه" />
+  <meta property="og:description" content="گرافیک دیزاینر، مدرس طراحی، هویت بصری و برندینگ" />
+  <meta property="og:image" content="assets/page-02.webp" />
+  <meta name="theme-color" content="#f47a12" />
+  <style>
+    :root {
+      --bg:#f7f4ed;
+      --paper:#fffaf0;
+      --ink:#15343a;
+      --muted:#6e7772;
+      --orange:#f47a12;
+      --orange-soft:#ffe0bf;
+      --line:rgba(21,52,58,.14);
+      --shadow:0 24px 70px rgba(21,52,58,.13);
+      --radius:28px;
+      --radius-sm:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      color:var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background:
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px),
+        radial-gradient(circle at 15% 5%, rgba(244,122,18,.13), transparent 32%),
+        radial-gradient(circle at 85% 12%, rgba(21,52,58,.10), transparent 30%),
+        var(--bg);
+      background-size:42px 42px, 42px 42px, auto, auto, auto;
+      overflow-x:hidden;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .progress{position:fixed;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--orange),#ffb15f);transform-origin:right;transform:scaleX(0);z-index:2000}
+    .noise{position:fixed;inset:0;pointer-events:none;opacity:.10;background-image:radial-gradient(rgba(21,52,58,.35) .7px,transparent .7px);background-size:8px 8px;mix-blend-mode:multiply;}
+    .container{width:min(1180px, calc(100% - 32px));margin:auto}
+    .topbar{
+      position:sticky;top:12px;z-index:1000;margin:12px auto 0;width:min(1180px, calc(100% - 24px));
+      display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;
+      background:rgba(255,250,240,.78);border:1px solid var(--line);border-radius:999px;backdrop-filter:blur(18px);box-shadow:0 12px 38px rgba(21,52,58,.08)
+    }
+    .brand-mini{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.02em}
+    .mark{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--paper);font-weight:900;font-size:15px}
+    .nav{display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:center}
+    .nav a{font-size:13px;padding:9px 12px;border-radius:999px;color:rgba(21,52,58,.82)}
+    .nav a:hover{background:var(--orange-soft);color:var(--ink)}
+    .cta-small{background:var(--orange);color:white !important;font-weight:800;box-shadow:0 8px 24px rgba(244,122,18,.28)}
+    .hero{min-height:calc(100vh - 76px);display:grid;align-items:center;padding:72px 0 44px}
+    .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:28px;align-items:center}
+    .hero-copy{padding:36px;border-radius:var(--radius);background:rgba(255,250,240,.76);border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .hero-copy:before{content:"";position:absolute;inset:18px;border:2px dashed rgba(244,122,18,.45);border-radius:22px;pointer-events:none}
+    .hero-copy>*{position:relative}
+    .kicker{color:var(--orange);font-weight:900;margin:0 0 10px;font-size:15px}
+    h1{font-size:clamp(42px, 7vw, 96px);line-height:.9;margin:0 0 18px;letter-spacing:-.07em}
+    .subtitle{font-size:clamp(18px,2.3vw,27px);line-height:1.8;margin:0 0 18px;color:#1e464b;font-weight:700}
+    .about-lead{font-size:16px;line-height:2.15;color:#38575b;margin:0 0 26px;text-align:justify}
+    .buttons{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);font-weight:900;background:#fff;color:var(--ink);transition:.2s ease}
+    .btn.primary{background:var(--ink);color:white;border-color:var(--ink)}
+    .btn.orange{background:var(--orange);color:white;border-color:var(--orange)}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(21,52,58,.15)}
+    .hero-visual{position:relative}
+    .hero-card{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);transform:rotate(-1.2deg)}
+    .hero-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+    .float-card{position:absolute;left:5%;bottom:-28px;background:rgba(21,52,58,.96);color:#fff;padding:16px 18px;border-radius:22px;box-shadow:0 20px 52px rgba(21,52,58,.28);max-width:330px}
+    .float-card b{display:block;font-size:26px;color:#fff;margin-bottom:6px}
+    .float-card span{color:rgba(255,255,255,.78);font-size:13px;line-height:1.8}
+    section{scroll-margin-top:90px}
+    .section{padding:64px 0}
+    .section-title{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:22px}
+    .section-title h2{font-size:clamp(30px,4vw,54px);line-height:1;margin:0;letter-spacing:-.04em}
+    .section-title p{margin:0;color:var(--muted);line-height:1.9;max-width:560px}
+    .cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .info-card{background:rgba(255,250,240,.82);border:1px solid var(--line);border-radius:var(--radius-sm);padding:22px;box-shadow:0 18px 50px rgba(21,52,58,.08)}
+    .info-card h3{margin:0 0 14px;font-size:21px}
+    .info-card ul{padding:0;margin:0;list-style:none;display:grid;gap:11px}
+    .info-card li{line-height:1.65;color:#365358;position:relative;padding-right:18px}
+    .info-card li:before{content:"";position:absolute;right:0;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--orange)}
+    .timeline{display:grid;gap:12px}
+    .timeline-item{display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:start;padding:14px;border-radius:18px;background:rgba(255,255,255,.55);border:1px solid rgba(21,52,58,.09)}
+    .year{font-weight:900;color:var(--orange);font-size:13px;direction:ltr;text-align:left}
+    .timeline-item b{display:block;margin-bottom:4px}
+    .timeline-item span{color:var(--muted);font-size:14px;line-height:1.7}
+    .skill-cloud{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{display:inline-flex;padding:10px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.62);font-weight:750;color:#25464a}
+    .project-filter{position:sticky;top:78px;z-index:900;background:rgba(247,244,237,.84);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:12px;margin-bottom:20px;display:grid;gap:12px;box-shadow:0 12px 36px rgba(21,52,58,.07)}
+    .search{display:flex;align-items:center;gap:10px;background:white;border:1px solid var(--line);border-radius:999px;padding:0 14px}
+    .search input{width:100%;border:0;outline:0;background:transparent;padding:13px 0;font:inherit;color:var(--ink)}
+    .project-links{display:flex;gap:8px;overflow:auto;padding-bottom:2px;scrollbar-width:thin}
+    .project-links a{white-space:nowrap;padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.74);border:1px solid var(--line);font-size:13px;font-weight:800;color:#315256}
+    .project-links a:hover{background:var(--ink);color:white}
+    .project-list{display:grid;gap:28px}
+    .project-card{background:rgba(255,250,240,.87);border:1px solid var(--line);border-radius:32px;padding:24px;box-shadow:var(--shadow);overflow:hidden}
+    .project-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:12px}
+    .eyebrow{display:inline-flex;color:var(--orange);font-weight:900;font-size:13px;margin-bottom:8px;letter-spacing:.03em;text-transform:uppercase;direction:ltr}
+    .project-head h3{direction:ltr;text-align:left;font-size:clamp(26px,4vw,48px);line-height:1;margin:0;letter-spacing:-.06em}
+    .fa-title{font-weight:900;font-size:18px;margin:8px 0 0;color:#34565b}
+    .mini-link{font-size:12px;direction:ltr;color:var(--muted);border:1px dashed rgba(244,122,18,.45);border-radius:999px;padding:8px 10px;background:#fff7ed}
+    .project-desc{font-size:16px;color:#415f62;line-height:2;margin:0 0 18px;max-width:860px}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .shot{border:0;padding:0;background:transparent;border-radius:22px;overflow:hidden;cursor:zoom-in;box-shadow:0 12px 32px rgba(21,52,58,.11);border:1px solid rgba(21,52,58,.11)}
+    .shot img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease, filter .35s ease}
+    .shot:hover img{transform:scale(1.025);filter:saturate(1.07) contrast(1.02)}
+    .shot.feature{grid-column:span 2}
+    .contact-panel{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+    .contact-box{background:var(--ink);color:#fff;border-radius:34px;padding:32px;box-shadow:var(--shadow)}
+    .contact-box h2{margin:0 0 12px;font-size:42px;line-height:1.1}
+    .contact-box p{line-height:2;color:rgba(255,255,255,.76);margin:0 0 24px}
+    .contact-items{display:grid;gap:10px}
+    .contact-items a{display:flex;direction:ltr;justify-content:space-between;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px 16px;color:#fff}
+    .contact-items small{direction:rtl;color:rgba(255,255,255,.64)}
+    .download-box{background:rgba(255,250,240,.9);border:1px solid var(--line);border-radius:34px;padding:32px;box-shadow:var(--shadow)}
+    .download-box h3{font-size:30px;margin:0 0 12px}
+    .download-box p{line-height:2;color:var(--muted);margin:0 0 22px}
+    footer{padding:40px 0 28px;color:var(--muted);text-align:center;font-size:13px}
+    .lightbox{position:fixed;inset:0;background:rgba(5,15,18,.88);z-index:3000;display:none;align-items:center;justify-content:center;padding:24px}
+    .lightbox.open{display:flex}
+    .lightbox-inner{width:min(1280px,100%);position:relative}
+    .lightbox img{width:100%;max-height:86vh;object-fit:contain;border-radius:22px;box-shadow:0 30px 90px rgba(0,0,0,.45)}
+    .close{position:absolute;top:-14px;left:-14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--orange);color:white;font-size:24px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+    .caption{color:white;text-align:center;margin-top:12px;direction:ltr;font-size:13px;opacity:.78}
+    @media (max-width:900px){
+      .hero-grid,.cards-grid,.contact-panel{grid-template-columns:1fr}
+      .hero{padding-top:38px}
+      .float-card{position:static;margin-top:12px;max-width:100%;border-radius:22px}
+      .hero-card{transform:none}
+      .nav{display:none}
+      .project-filter{top:68px}
+      .section-title{display:block}
+      .section-title p{margin-top:10px}
+    }
+    @media (max-width:640px){
+      .topbar{top:8px;border-radius:22px}
+      .brand-mini span{display:none}
+      .hero-copy{padding:26px}
+      .hero-copy:before{inset:12px;border-radius:18px}
+      .cards-grid,.gallery{grid-template-columns:1fr}
+      .shot.feature{grid-column:auto}
+      .project-card{padding:16px;border-radius:24px}
+      .timeline-item{grid-template-columns:1fr}
+      .project-head{display:block}
+      .mini-link{display:inline-flex;margin-top:12px}
+      .contact-box h2{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a class="brand-mini" href="#home" aria-label="خانه">
+      <span class="mark">SS</span>
+      <span>صمصام سمویی</span>
+    </a>
+    <nav class="nav" aria-label="ناوبری اصلی">
+      <a href="#about">درباره</a>
+      <a href="#skills">مهارت‌ها</a>
+      <a href="#experience">تجربیات</a>
+      <a href="#projects">پروژه‌ها</a>
+      <a href="#contact" class="cta-small">تماس</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Graphic Designer | Instructor</p>
+          <h1>صمصام سمویی</h1>
+          <p class="subtitle">گرافیک دیزاینر و مدرس نرم‌افزارهای طراحی در اصفهان و تهران</p>
+          <p class="about-lead">بیش از ۶ سال تجربه حرفه‌ای در طراحی تبلیغات، هویت بصری، طراحی لوگو، پوستر و برندینگ؛ همراه با سابقه آموزش فتوشاپ و ایلاستریتور و همکاری با برندها، کسب‌وکارهای نوپا، استودیوها و تیم‌های خلاق.</p>
+          <div class="buttons">
+            <a class="btn primary" href="#projects">مشاهده پروژه‌ها</a>
+            <a class="btn orange" href="mailto:Samsamsamoei7@gmail.com">ارسال ایمیل</a>
+            <a class="btn" href="assets/Samsam-Samoei-Portfolio.pdf" download>دانلود PDF اصلی</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <button class="hero-card shot" data-src="assets/page-02.webp" data-title="Resume Overview" aria-label="نمایش رزومه">
+            <img src="assets/page-02.webp" alt="رزومه صمصام سمویی" />
+          </button>
+          <div class="float-card">
+            <b>Branding • Logo • Visual Identity</b>
+            <span>یک پورتفولیوی تک‌صفحه‌ای و اسکرولی برای اشتراک‌گذاری در لینکدین، اینستاگرام و رزومه آنلاین.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-title">
+        <h2>درباره من</h2>
+        <p>تمرکز کاری بر خلق طرح‌هایی است که علاوه بر کیفیت بصری، از نظر انتقال پیام و ارتباط مؤثر با مخاطب نیز دقیق، هدفمند و قابل‌استفاده باشند.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="info-card">
+          <h3>هویت حرفه‌ای</h3>
+          <ul>
+            <li>گرافیک دیزاینر و مدرس نرم‌افزارهای طراحی</li>
+            <li>طراحی لوگو، هویت بصری، برندینگ و تبلیغات</li>
+            <li>فعالیت در پروژه‌های فریلنس، استودیویی و تیمی</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>اطلاعات تماس</h3>
+          <ul>
+            <li><a href="mailto:Samsamsamoei7@gmail.com">Samsamsamoei7@gmail.com</a></li>
+            <li><a href="tel:+989386046962" dir="ltr">+98 938 604 69 62</a></li>
+            <li>اصفهان | تهران</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>دستاوردها</h3>
+          <ul>
+            <li>نمایشگاه گروهی عکاسی «فرم، فضا، حضور» | ۱۴۰۱</li>
+            <li>المپیاد ملی گرافیک آموزش هنر کشور «پوستر» | ۱۴۰۳</li>
+            <li>آموزش عملی طراحی به هنرجویان در مراکز آموزشی اصفهان</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-title">
+        <h2>مهارت‌ها</h2>
+        <p>ترکیبی از مهارت‌های فنی، طراحی مفهومی و توانایی انتقال تجربه در کلاس و پروژه‌های واقعی.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="info-card">
+          <h3>Hard Skills</h3>
+          <div class="skill-cloud">
+            <span class="chip">فتوشاپ</span><span class="chip">ایلاستریتور</span><span class="chip">طراحی لوگو</span><span class="chip">هویت بصری</span><span class="chip">ایده‌یابی</span><span class="chip">برندینگ</span><span class="chip">زبان انگلیسی</span><span class="chip">زبان ترکی</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <h3>Soft Skills</h3>
+          <div class="skill-cloud">
+            <span class="chip">حل مسئله</span><span class="chip">ارتباط بصری مؤثر</span><span class="chip">توسعه کانسپت</span><span class="chip">دقت به جزئیات</span><span class="chip">همکاری تیمی</span><span class="chip">فن بیان</span><span class="chip">مدیریت زمان</span><span class="chip">انعطاف‌پذیری</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <h3>خدمات اصلی</h3>
+          <ul>
+            <li>طراحی هویت بصری برند</li>
+            <li>طراحی اقلام چاپی، تبلیغاتی و بسته‌بندی</li>
+            <li>آموزش فتوشاپ و ایلاستریتور</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-title">
+        <h2>تجربیات و تحصیلات</h2>
+        <p>مسیر کاری و آموزشی به صورت خلاصه و اسکرولی برای خوانایی بهتر در موبایل و لینکدین.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="info-card">
+          <h3>تجربیات کاری</h3>
+          <div class="timeline">
+            <div class="timeline-item"><div class="year">1398-1405</div><div><b>فریلنسر</b><span>طراحی لوگو، هویت بصری و برندینگ</span></div></div>
+            <div class="timeline-item"><div class="year">1400-1401</div><div><b>گرافیست ارشد</b><span>آکادمی هنر نارین</span></div></div>
+            <div class="timeline-item"><div class="year">1402-1403</div><div><b>گرافیست ارشد</b><span>گروه آرن</span></div></div>
+            <div class="timeline-item"><div class="year">1402-1404</div><div><b>مدرس فتوشاپ و ایلاستریتور</b><span>آکادمی هنر نارین</span></div></div>
+            <div class="timeline-item"><div class="year">1403-1405</div><div><b>مدرس فتوشاپ و ایلاستریتور</b><span>آموزشگاه فنی‌حرفه‌ای امیرکبیر</span></div></div>
+            <div class="timeline-item"><div class="year">1404-1405</div><div><b>مدرس فتوشاپ و ایلاستریتور</b><span>آموزشگاه فنی‌حرفه‌ای فراتر / کاروکمپ</span></div></div>
+          </div>
+        </div>
+        <div class="info-card">
+          <h3>تحصیلات</h3>
+          <div class="timeline">
+            <div class="timeline-item"><div class="year">1396-1400</div><div><b>کارشناسی مهندسی معماری</b><span>دانشگاه آزاد خمینی‌شهر</span></div></div>
+            <div class="timeline-item"><div class="year">1397-1399</div><div><b>دوره جامع گرافیک</b><span>آکادمی هنر نارین</span></div></div>
+          </div>
+        </div>
+        <div class="info-card">
+          <h3>رویکرد طراحی</h3>
+          <ul>
+            <li>شروع از فهم مسئله، شخصیت برند و مخاطب</li>
+            <li>توسعه کانسپت، ایده و سیستم بصری یکپارچه</li>
+            <li>تحویل خروجی‌های کاربردی برای چاپ، دیجیتال و محیط</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-title">
+        <h2>پروژه‌ها</h2>
+        <p>پروژه‌ها به جای حالت PDF صفحه‌به‌صفحه، در قالب تاپیک‌های جدا و گالری اسکرولی مرتب شده‌اند. روی هر تصویر بزنید تا بزرگ شود.</p>
+      </div>
+      <div class="project-filter">
+        <label class="search" for="projectSearch">
+          <span>جستجو</span>
+          <input id="projectSearch" type="search" placeholder="مثلاً لوگو، کافه، سما گشت، بسته‌بندی..." />
+        </label>
+        <div class="project-links" aria-label="فهرست پروژه‌ها"><a href="#sin-sharif">سینا شریفی</a><a href="#click-studio">استودیو عکاسی کلیک</a><a href="#sama-gasht">آژانس هواپیمایی سما گشت</a><a href="#mobina">فروشگاه مبینا</a><a href="#bear-cafe">کافه بر</a><a href="#payam-kitchen">آشپزخانه پیام</a><a href="#arias-jewelry">جواهرات آریاس</a><a href="#rafie-electric">گروه مهندسی رفیع الکتریک</a></div>
+      </div>
+      <div class="project-list" id="projectList">
+        
+        <article class="project-card" id="sin-sharif" data-project="SIN SHARIF سینا شریفی Brand Identity">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Brand Identity</span>
+              <h3>SIN SHARIF</h3>
+              <p class="fa-title">سینا شریفی</p>
+            </div>
+            <a class="mini-link" href="#sin-sharif">#sinsharif</a>
+          </div>
+          <p class="project-desc">هویت بصری با محوریت امضای شخصی، اثر انگشت و ماندگاری سبک در پروژه‌های کافه، رستوران، آموزش و فرهنگ‌سازی.</p>
+          <div class="gallery">
+            <button class="shot feature" data-src="assets/page-04.webp" data-title="SIN SHARIF - صفحه 4" aria-label="نمایش تصویر SIN SHARIF صفحه 4">
+              <img loading="lazy" src="assets/page-04.webp" alt="سینا شریفی - نمونه کار صفحه 4" />
+            </button><button class="shot " data-src="assets/page-05.webp" data-title="SIN SHARIF - صفحه 5" aria-label="نمایش تصویر SIN SHARIF صفحه 5">
+              <img loading="lazy" src="assets/page-05.webp" alt="سینا شریفی - نمونه کار صفحه 5" />
+            </button><button class="shot " data-src="assets/page-06.webp" data-title="SIN SHARIF - صفحه 6" aria-label="نمایش تصویر SIN SHARIF صفحه 6">
+              <img loading="lazy" src="assets/page-06.webp" alt="سینا شریفی - نمونه کار صفحه 6" />
+            </button><button class="shot " data-src="assets/page-07.webp" data-title="SIN SHARIF - صفحه 7" aria-label="نمایش تصویر SIN SHARIF صفحه 7">
+              <img loading="lazy" src="assets/page-07.webp" alt="سینا شریفی - نمونه کار صفحه 7" />
+            </button><button class="shot " data-src="assets/page-08.webp" data-title="SIN SHARIF - صفحه 8" aria-label="نمایش تصویر SIN SHARIF صفحه 8">
+              <img loading="lazy" src="assets/page-08.webp" alt="سینا شریفی - نمونه کار صفحه 8" />
+            </button><button class="shot " data-src="assets/page-09.webp" data-title="SIN SHARIF - صفحه 9" aria-label="نمایش تصویر SIN SHARIF صفحه 9">
+              <img loading="lazy" src="assets/page-09.webp" alt="سینا شریفی - نمونه کار صفحه 9" />
+            </button><button class="shot " data-src="assets/page-10.webp" data-title="SIN SHARIF - صفحه 10" aria-label="نمایش تصویر SIN SHARIF صفحه 10">
+              <img loading="lazy" src="assets/page-10.webp" alt="سینا شریفی - نمونه کار صفحه 10" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="click-studio" data-project="CLICK STUDIO استودیو عکاسی کلیک Logo Type">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Logo Type</span>
+              <h3>CLICK STUDIO</h3>
+              <p class="fa-title">استودیو عکاسی کلیک</p>
+            </div>
+            <a class="mini-link" href="#click-studio">#clickstudio</a>
+          </div>
+          <p class="project-desc">لوگوتایپی بر پایه مفهوم کلیک؛ انتقال لحظه ثبت، سرعت، دقت و ثانیه طلایی در عکاسی.</p>
+          <div class="gallery">
+            <button class="shot feature" data-src="assets/page-12.webp" data-title="CLICK STUDIO - صفحه 12" aria-label="نمایش تصویر CLICK STUDIO صفحه 12">
+              <img loading="lazy" src="assets/page-12.webp" alt="استودیو عکاسی کلیک - نمونه کار صفحه 12" />
+            </button><button class="shot " data-src="assets/page-13.webp" data-title="CLICK STUDIO - صفحه 13" aria-label="نمایش تصویر CLICK STUDIO صفحه 13">
+              <img loading="lazy" src="assets/page-13.webp" alt="استودیو عکاسی کلیک - نمونه کار صفحه 13" />
+            </button><button class="shot " data-src="assets/page-14.webp" data-title="CLICK STUDIO - صفحه 14" aria-label="نمایش تصویر CLICK STUDIO صفحه 14">
+              <img loading="lazy" src="assets/page-14.webp" alt="استودیو عکاسی کلیک - نمونه کار صفحه 14" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="sama-gasht" data-project="SAMA GASHT آژانس هواپیمایی سما گشت Travel Branding">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Travel Branding</span>
+              <h3>SAMA GASHT</h3>
+              <p class="fa-title">آژانس هواپیمایی سما گشت</p>
+            </div>
+            <a class="mini-link" href="#sama-gasht">#samagasht</a>
+          </div>
+          <p class="project-desc">هویت بصری برای یک آژانس آنلاین گردشگری در اصفهان، با تأکید بر رزرو سریع بلیت، تور و هتل بدون اتلاف وقت.</p>
+          <div class="gallery">
+            <button class="shot feature" data-src="assets/page-16.webp" data-title="SAMA GASHT - صفحه 16" aria-label="نمایش تصویر SAMA GASHT صفحه 16">
+              <img loading="lazy" src="assets/page-16.webp" alt="آژانس هواپیمایی سما گشت - نمونه کار صفحه 16" />
+            </button><button class="shot " data-src="assets/page-17.webp" data-title="SAMA GASHT - صفحه 17" aria-label="نمایش تصویر SAMA GASHT صفحه 17">
+              <img loading="lazy" src="assets/page-17.webp" alt="آژانس هواپیمایی سما گشت - نمونه کار صفحه 17" />
+            </button><button class="shot " data-src="assets/page-18.webp" data-title="SAMA GASHT - صفحه 18" aria-label="نمایش تصویر SAMA GASHT صفحه 18">
+              <img loading="lazy" src="assets/page-18.webp" alt="آژانس هواپیمایی سما گشت - نمونه کار صفحه 18" />
+            </button><button class="shot " data-src="assets/page-19.webp" data-title="SAMA GASHT - صفحه 19" aria-label="نمایش تصویر SAMA GASHT صفحه 19">
+              <img loading="lazy" src="assets/page-19.webp" alt="آژانس هواپیمایی سما گشت - نمونه کار صفحه 19" />
+            </button><button class="shot " data-src="assets/page-20.webp" data-title="SAMA GASHT - صفحه 20" aria-label="نمایش تصویر SAMA GASHT صفحه 20">
+              <img loading="lazy" src="assets/page-20.webp" alt="آژانس هواپیمایی سما گشت - نمونه کار صفحه 20" />
+            </button><button class="shot " data-src="assets/page-21.webp" data-title="SAMA GASHT - صفحه 21" aria-label="نمایش تصویر SAMA GASHT صفحه 21">
+              <img loading="lazy" src="assets/page-21.webp" alt="آژانس هواپیمایی سما گشت - نمونه کار صفحه 21" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="mobina" data-project="MOBINA فروشگاه مبینا Beauty Identity">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Beauty Identity</span>
+              <h3>MOBINA</h3>
+              <p class="fa-title">فروشگاه مبینا</p>
+            </div>
+            <a class="mini-link" href="#mobina">#mobina</a>
+          </div>
+          <p class="project-desc">هویت بصری فروشگاه لوازم آرایشی و بهداشتی با مفاهیم تحول، اصالت، احترام، سلامت و جایگاه زن در فرهنگ ایرانی.</p>
+          <div class="gallery">
+            <button class="shot " data-src="assets/page-23.webp" data-title="MOBINA - صفحه 23" aria-label="نمایش تصویر MOBINA صفحه 23">
+              <img loading="lazy" src="assets/page-23.webp" alt="فروشگاه مبینا - نمونه کار صفحه 23" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="bear-cafe" data-project="BEAR CAFE کافه بر Cafe Branding">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Cafe Branding</span>
+              <h3>BEAR CAFE</h3>
+              <p class="fa-title">کافه بر</p>
+            </div>
+            <a class="mini-link" href="#bear-cafe">#bearcafe</a>
+          </div>
+          <p class="project-desc">طراحی هویت یک کافه لوکال؛ از لوگو تا بسته‌بندی و یونیفرم با حفظ حس‌وحال واژه «بر».</p>
+          <div class="gallery">
+            <button class="shot feature" data-src="assets/page-25.webp" data-title="BEAR CAFE - صفحه 25" aria-label="نمایش تصویر BEAR CAFE صفحه 25">
+              <img loading="lazy" src="assets/page-25.webp" alt="کافه بر - نمونه کار صفحه 25" />
+            </button><button class="shot " data-src="assets/page-26.webp" data-title="BEAR CAFE - صفحه 26" aria-label="نمایش تصویر BEAR CAFE صفحه 26">
+              <img loading="lazy" src="assets/page-26.webp" alt="کافه بر - نمونه کار صفحه 26" />
+            </button><button class="shot " data-src="assets/page-27.webp" data-title="BEAR CAFE - صفحه 27" aria-label="نمایش تصویر BEAR CAFE صفحه 27">
+              <img loading="lazy" src="assets/page-27.webp" alt="کافه بر - نمونه کار صفحه 27" />
+            </button><button class="shot " data-src="assets/page-28.webp" data-title="BEAR CAFE - صفحه 28" aria-label="نمایش تصویر BEAR CAFE صفحه 28">
+              <img loading="lazy" src="assets/page-28.webp" alt="کافه بر - نمونه کار صفحه 28" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="payam-kitchen" data-project="PAYAM KITCHEN آشپزخانه پیام Restaurant Identity">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Restaurant Identity</span>
+              <h3>PAYAM KITCHEN</h3>
+              <p class="fa-title">آشپزخانه پیام</p>
+            </div>
+            <a class="mini-link" href="#payam-kitchen">#payamkitchen</a>
+          </div>
+          <p class="project-desc">هویت بصری مدرن و ساختاریافته برای آشپزخانه‌ای حرفه‌ای با تمرکز تخصصی روی برگر، نظم، ثبات و کیفیت.</p>
+          <div class="gallery">
+            <button class="shot feature" data-src="assets/page-30.webp" data-title="PAYAM KITCHEN - صفحه 30" aria-label="نمایش تصویر PAYAM KITCHEN صفحه 30">
+              <img loading="lazy" src="assets/page-30.webp" alt="آشپزخانه پیام - نمونه کار صفحه 30" />
+            </button><button class="shot " data-src="assets/page-31.webp" data-title="PAYAM KITCHEN - صفحه 31" aria-label="نمایش تصویر PAYAM KITCHEN صفحه 31">
+              <img loading="lazy" src="assets/page-31.webp" alt="آشپزخانه پیام - نمونه کار صفحه 31" />
+            </button><button class="shot " data-src="assets/page-32.webp" data-title="PAYAM KITCHEN - صفحه 32" aria-label="نمایش تصویر PAYAM KITCHEN صفحه 32">
+              <img loading="lazy" src="assets/page-32.webp" alt="آشپزخانه پیام - نمونه کار صفحه 32" />
+            </button><button class="shot " data-src="assets/page-33.webp" data-title="PAYAM KITCHEN - صفحه 33" aria-label="نمایش تصویر PAYAM KITCHEN صفحه 33">
+              <img loading="lazy" src="assets/page-33.webp" alt="آشپزخانه پیام - نمونه کار صفحه 33" />
+            </button><button class="shot " data-src="assets/page-34.webp" data-title="PAYAM KITCHEN - صفحه 34" aria-label="نمایش تصویر PAYAM KITCHEN صفحه 34">
+              <img loading="lazy" src="assets/page-34.webp" alt="آشپزخانه پیام - نمونه کار صفحه 34" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="arias-jewelry" data-project="ARIAS JEWELRY جواهرات آریاس Minimal Identity">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Minimal Identity</span>
+              <h3>ARIAS JEWELRY</h3>
+              <p class="fa-title">جواهرات آریاس</p>
+            </div>
+            <a class="mini-link" href="#arias-jewelry">#ariasjewelry</a>
+          </div>
+          <p class="project-desc">هویت بصری مدرن و مینیمال برای برند نقره و جواهرات در بافت تاریخی نقش جهان؛ ترکیب سنت محیط با مدرنیته برند.</p>
+          <div class="gallery">
+            <button class="shot feature" data-src="assets/page-36.webp" data-title="ARIAS JEWELRY - صفحه 36" aria-label="نمایش تصویر ARIAS JEWELRY صفحه 36">
+              <img loading="lazy" src="assets/page-36.webp" alt="جواهرات آریاس - نمونه کار صفحه 36" />
+            </button><button class="shot " data-src="assets/page-37.webp" data-title="ARIAS JEWELRY - صفحه 37" aria-label="نمایش تصویر ARIAS JEWELRY صفحه 37">
+              <img loading="lazy" src="assets/page-37.webp" alt="جواهرات آریاس - نمونه کار صفحه 37" />
+            </button><button class="shot " data-src="assets/page-38.webp" data-title="ARIAS JEWELRY - صفحه 38" aria-label="نمایش تصویر ARIAS JEWELRY صفحه 38">
+              <img loading="lazy" src="assets/page-38.webp" alt="جواهرات آریاس - نمونه کار صفحه 38" />
+            </button><button class="shot " data-src="assets/page-39.webp" data-title="ARIAS JEWELRY - صفحه 39" aria-label="نمایش تصویر ARIAS JEWELRY صفحه 39">
+              <img loading="lazy" src="assets/page-39.webp" alt="جواهرات آریاس - نمونه کار صفحه 39" />
+            </button><button class="shot " data-src="assets/page-40.webp" data-title="ARIAS JEWELRY - صفحه 40" aria-label="نمایش تصویر ARIAS JEWELRY صفحه 40">
+              <img loading="lazy" src="assets/page-40.webp" alt="جواهرات آریاس - نمونه کار صفحه 40" />
+            </button>
+          </div>
+        </article>
+    
+
+        <article class="project-card" id="rafie-electric" data-project="RAFIE ELECTRIC گروه مهندسی رفیع الکتریک Packaging">
+          <div class="project-head">
+            <div>
+              <span class="eyebrow">Packaging</span>
+              <h3>RAFIE ELECTRIC</h3>
+              <p class="fa-title">گروه مهندسی رفیع الکتریک</p>
+            </div>
+            <a class="mini-link" href="#rafie-electric">#rafieelectric</a>
+          </div>
+          <p class="project-desc">طراحی بسته‌بندی محصول با رویکرد منظم، فنی و قابل‌اعتماد برای ارائه در بازار تجهیزات الکتریکی.</p>
+          <div class="gallery">
+            <button class="shot " data-src="assets/page-41.webp" data-title="RAFIE ELECTRIC - صفحه 41" aria-label="نمایش تصویر RAFIE ELECTRIC صفحه 41">
+              <img loading="lazy" src="assets/page-41.webp" alt="گروه مهندسی رفیع الکتریک - نمونه کار صفحه 41" />
+            </button>
+          </div>
+        </article>
+    
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <div class="contact-box">
+          <h2>برای همکاری، آموزش یا سفارش طراحی</h2>
+          <p>از طریق ایمیل یا تماس مستقیم می‌توانید ارتباط بگیرید. این صفحه برای قرار گرفتن در Bio اینستاگرام، لینکدین و ارسال به کارفرما آماده شده است.</p>
+          <div class="contact-items">
+            <a href="mailto:Samsamsamoei7@gmail.com"><small>Email</small><span>Samsamsamoei7@gmail.com</span></a>
+            <a href="tel:+989386046962"><small>Phone</small><span>+98 938 604 69 62</span></a>
+          </div>
+        </div>
+        <div class="download-box">
+          <h3>نسخه اصلی پورتفولیو</h3>
+          <p>در صورت نیاز، فایل PDF اصلی هم داخل همین سایت قرار داده شده تا مخاطب بتواند نسخه رسمی را دانلود کند.</p>
+          <a class="btn primary" href="assets/Samsam-Samoei-Portfolio.pdf" download>دانلود PDF اصلی</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">© Samsam Samoei — Scroll Portfolio Website</footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="close" id="closeLightbox" aria-label="بستن">×</button>
+      <img id="lightboxImg" alt="نمایش بزرگ نمونه کار" />
+      <div class="caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script>
+    const progress = document.getElementById('progress');
+    const updateProgress = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? window.scrollY / max : 0;
+      progress.style.transform = `scaleX(${ratio})`;
+    };
+    window.addEventListener('scroll', updateProgress, {passive:true});
+    updateProgress();
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    document.querySelectorAll('.shot').forEach(btn => {
+      btn.addEventListener('click', () => {
+        lightboxImg.src = btn.dataset.src || btn.querySelector('img').src;
+        lightboxCaption.textContent = btn.dataset.title || '';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden','false');
+      });
+    });
+    const closeLightbox = () => {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden','true');
+      lightboxImg.src = '';
+    };
+    document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if(e.target === lightbox) closeLightbox(); });
+    window.addEventListener('keydown', e => { if(e.key === 'Escape') closeLightbox(); });
+
+    const search = document.getElementById('projectSearch');
+    const cards = [...document.querySelectorAll('.project-card')];
+    search.addEventListener('input', () => {
+      const q = search.value.trim().toLowerCase();
+      cards.forEach(card => {
+        const hay = (card.dataset.project + ' ' + card.innerText).toLowerCase();
+        card.style.display = hay.includes(q) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
